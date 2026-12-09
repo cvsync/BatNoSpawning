@@ -12,13 +12,13 @@ It works in both single-player worlds and multiplayer servers.
 
 ## Latest Release
 
-1.0.2
+1.0.3
 
 ## Java Edition
 
-### Minecraft 26.1 / 26.1.1 / 26.1.2 / 26.2 / 26.3 or later
+### Minecraft 26.1 / 26.1.1 / 26.1.2 / 26.2 / 26.3 / 26.4 or later
 
-1. Download `BatNoSpawning.zip` from the `1.0.2` directory.
+1. Download `BatNoSpawning.zip` from the `1.0.3` directory.
 
 2. Place the downloaded file in your Minecraft `datapacks` folder.
 
